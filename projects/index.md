@@ -49,17 +49,17 @@ We are researching federated learning and distributed AI frameworks for privacy-
 
 {% capture text %}
 
-Research Focus 3 description text...
-
-
+We are researching reliable, adaptive deep learning models for healthcare and clinical decision support across multimodal medical data. Traditional diagnostic and prognostic workflows are often time-consuming, rely on fragmented patient records, and struggle with incomplete signals or shifting clinical distributions; using AI across imaging, speech, genomic, and physiological data can speed up screening and improve diagnostic consistency, supporting better patient outcomes and timely care. Our current focus is on multimodal continual learning, self-supervised robustness, and fairness-aware federated modeling.
+{% include tags.html tags="Fed-Med, AICONV, GITRC" %}
 {% endcapture %}
 
 {%
   include feature.html
-  image="images/team.jpg"
-  title="Research Focus 3"
+  image="images/projects/medical.jpg"
+  title="Healthcare & Clinical AI"
   text=text
 %}
+<!-- Photo by CARLOSCRUZ ARTEGRAFIA: https://www.pexels.com/photo/vital-signs-monitor-in-close-up-photography-11198232/ -->
 
 <!-- 
 <p class="center">
