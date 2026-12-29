@@ -15,6 +15,7 @@ nav:
 {% capture text %}
 
 We are researching effective and efficient deep learning based computer vision models for plant disease identification. Traditional manual field scouting is laborious, time intensive, and can be prone to errors, using DL vision models to find diseases can speed up scouting and reduce error rates, helping to reduce the loss in yield and improve food production and security. The current focus is on improving model architectures, reducing model size and distributed learning.
+{% include tags.html tags="Digital Agriculture, AICONV, GITRC" %}
 
 {% endcapture %}
 
@@ -23,10 +24,6 @@ We are researching effective and efficient deep learning based computer vision m
   image="images/projects/digital_agriculture.jpg"
   title="Digital Agriculture"
   text=text
-  tags:
-    - Digital-Agriculture
-    - AICONV
-    - GITRC
 %}
 
 {% capture text %}
