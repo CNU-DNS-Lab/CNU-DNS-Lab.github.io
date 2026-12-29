@@ -27,24 +27,14 @@ We are researching effective and efficient deep learning based computer vision m
 
 {% capture text %}
 
-For projects, code, datasets and other resources check the projects page.
-
-{%
-  include button.html
-  link="projects"
-  text="Browse our projects"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
+Research Focus 2 description text...
 
 {% endcapture %}
 
 {%
   include feature.html
   image="images/tomato.jpg"
-  link="projects"
-  title="Our Projects"
+  title="Research Focus 2"
   flip=true
   style="bare"
   text=text
@@ -52,24 +42,15 @@ For projects, code, datasets and other resources check the projects page.
 
 {% capture text %}
 
-Meet the DNS Lab team.
+Research Focus 3 description text...
 
-{%
-  include button.html
-  link="team"
-  text="Meet our team"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
 
 {% endcapture %}
 
 {%
   include feature.html
   image="images/team.jpg"
-  link="team"
-  title="Our Team"
+  title="Research Focus 3"
   text=text
 %}
 
