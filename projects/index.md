@@ -20,7 +20,7 @@ We are researching effective and efficient deep learning based computer vision m
 
 {%
   include feature.html
-  image="images/projects/digital_agriculture.png"
+  image="images/projects/digital_agriculture.jpg"
   title="Digital Agriculture"
   text=text
 %}
