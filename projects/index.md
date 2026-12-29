@@ -8,7 +8,7 @@ nav:
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
 
 <p class="center">
-Find current Research Focus, Projects, and Software here.
+Find Current <a href="#current-research-focus">Research Focus</a>, <a href="#current-projects">Projects</a>, and <a href="#open-source-resources">Open-Source Software</a> here.
 </p>
 
 {% include section.html %}
@@ -76,7 +76,7 @@ We are researching reliable, adaptive deep learning models for healthcare and cl
 
 
 
-## Current Projects at DNS Lab
+## Current Projects
 
 <p class="center">
 Current Projects carried out at DNS Lab include:
