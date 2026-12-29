@@ -54,17 +54,15 @@ Research Focus 3 description text...
   text=text
 %}
 
-
-
-{% include section.html %}
-
 <!-- 
 <p class="center">
   <a href="#open-source-resources">Jump to Open-Source Resources</a>
 </p>
  -->
 
+
 {% include section.html %}
+
 
 
 ## Current Projects at DNS Lab
