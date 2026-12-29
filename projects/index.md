@@ -16,21 +16,11 @@ nav:
 
 We are researching effective and efficient deep learning based computer vision models for plant disease identification. Traditional manual field scouting is laborious, time intensive, and can be prone to errors, using DL vision models to find diseases can speed up scouting and reduce error rates, helping to reduce the loss in yield and improve food production and security. The current focus is on improving model architectures, reducing model size and distributed learning.
 
-<!-- {%
-  include button.html
-  link="research"
-  text="See our publications"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%} -->
-
 {% endcapture %}
 
 {%
   include feature.html
   image="images/projects/digital_agriculture.png"
-  <!-- link="research" -->
   title="Digital Agriculture"
   text=text
 %}
