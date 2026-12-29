@@ -27,20 +27,25 @@ We are researching effective and efficient deep learning based computer vision m
 %}
 <!-- (Photo by Mark Stebnicki: https://www.pexels.com/photo/hand-holding-piece-of-plant-16678079/) -->
 
+
+
+
 {% capture text %}
 
-Research Focus 2 description text...
-
+We are researching federated learning and distributed AI frameworks for privacy-preserving, scalable learning across decentralized data. Traditional centralized training requires pooling raw data in one place, which creates privacy, ownership, and bandwidth bottlenecks under non-IID conditions; federated learning lets edge nodes train collaboratively without sharing raw data, reducing yield loss and supporting food security. Our current focus is on adaptive clustering, sensitivity-aware fine-tuning, and balancing accuracy with network cost, as well as FL for speech recognition.   
+{% include tags.html tags="Fed-Med, AICONV, GITRC" %}
 {% endcapture %}
 
 {%
   include feature.html
-  image="images/tomato.jpg"
+  image="images/projects/fedai.jpg"
   title="Distributed AI"
   flip=true
   style="bare"
   text=text
 %}
+<!-- Photo by Santhosh Kanthala: https://www.pexels.com/photo/futuristic-3d-network-structure-visualization-39612972/ -->
+
 
 {% capture text %}
 
