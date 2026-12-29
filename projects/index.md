@@ -58,11 +58,14 @@ Research Focus 3 description text...
 
 {% include section.html %}
 
-
-
+<!-- 
 <p class="center">
   <a href="#open-source-resources">Jump to Open-Source Resources</a>
 </p>
+ -->
+
+{% include section.html %}
+
 
 ## Current Projects at DNS Lab
 
@@ -73,6 +76,10 @@ Current Projects carried out at DNS Lab include:
 {% include search-info.html %}
 
 {% include list.html component="card" data="projects" style="keuper" %}
+
+
+{% include section.html %}
+
 
 ## Open-Source Resources
 
