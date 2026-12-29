@@ -105,6 +105,10 @@ Meet the DNS Lab team.
   <a href="research">All publications can be found here!</a>
 </p>
 
+
+{% include section.html %}
+
+
 ## Recent News:
 <div style="display: flow-root;">
   {% for post in site.posts limit: 5 %}
