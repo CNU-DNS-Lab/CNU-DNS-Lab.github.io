@@ -23,7 +23,7 @@ We are researching effective and efficient deep learning based computer vision m
   include feature.html
   image="images/projects/digital_agriculture.jpg"
   title="Digital Agriculture"
-  text=text
+  text=text (Photo by Mark Stebnicki: https://www.pexels.com/photo/hand-holding-piece-of-plant-16678079/)
 %}
 
 {% capture text %}
@@ -35,7 +35,7 @@ Research Focus 2 description text...
 {%
   include feature.html
   image="images/tomato.jpg"
-  title="Research Focus 2"
+  title="Distributed AI"
   flip=true
   style="bare"
   text=text
