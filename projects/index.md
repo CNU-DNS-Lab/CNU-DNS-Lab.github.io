@@ -23,6 +23,10 @@ We are researching effective and efficient deep learning based computer vision m
   image="images/projects/digital_agriculture.jpg"
   title="Digital Agriculture"
   text=text
+  tags:
+    - Digital-Agriculture
+    - AICONV
+    - GITRC
 %}
 
 {% capture text %}
