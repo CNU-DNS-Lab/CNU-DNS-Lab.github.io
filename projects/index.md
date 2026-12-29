@@ -7,6 +7,10 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
 
+<p class="center">
+Find current Research Focus, Projects, and Software here.
+</p>
+
 {% include section.html %}
 
 
